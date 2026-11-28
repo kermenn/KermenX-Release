@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.29,
-    "version_code":  269,
+    "size_mb":  77.79,
+    "version_code":  270,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-11-26",
-    "version_name":  "v2.6.9",
-    "changelog":  "Optimasi Batch Where-Used 29.000+ PN anti-freeze (~3 detik, 1x bind tabel, preview 2.000 baris + full export Excel, dan proteksi log konsol)",
-    "sha256":  "e4d71b52d13d58b11ce6a6922503745ab46e8db1f7170aae2c05fb3205552f9d"
+    "release_date":  "2026-11-29",
+    "version_name":  "v2.7.0",
+    "changelog":  "New Feature: Interactive Inventory Executive Dashboard (Cyber-Slate Bento Grid WebView2 100% Offline dengan Auto-Sync OTIF, WO Readiness \u0026 Stock Posture)",
+    "sha256":  "7ede3f19e92cbe391ecbfa75068bdf09d2e57d3feb70b6fc8ad55b61b68d5846"
 }

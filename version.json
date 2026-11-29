@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.79,
-    "version_code":  270,
+    "version_code":  271,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-11-29",
-    "version_name":  "v2.7.0",
-    "changelog":  "New Feature: Interactive Inventory Executive Dashboard (Cyber-Slate Bento Grid WebView2 100% Offline dengan Auto-Sync OTIF, WO Readiness \u0026 Stock Posture)",
-    "sha256":  "7ede3f19e92cbe391ecbfa75068bdf09d2e57d3feb70b6fc8ad55b61b68d5846"
+    "version_name":  "v2.7.1",
+    "changelog":  "Unified WO Readiness, Stock \u0026 Inventory Posture + Auto-Sync AndroHeld, AndroHeld Admin Center layout, Inventory Dashboard header \u0026 sidebar order, Clean English Hose Consist sheet, Remove PRO C# badge, and Update-Safe Encrypted Admin Password",
+    "sha256":  "ada73f9cea821a739cbc4366ee9500d6ef8ec0f3c37000a965782d2e407fa4e4"
 }

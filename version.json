@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.79,
-    "version_code":  271,
+    "version_code":  272,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-11-29",
-    "version_name":  "v2.7.1",
-    "changelog":  "Unified WO Readiness, Stock \u0026 Inventory Posture + Auto-Sync AndroHeld, AndroHeld Admin Center layout, Inventory Dashboard header \u0026 sidebar order, Clean English Hose Consist sheet, Remove PRO C# badge, and Update-Safe Encrypted Admin Password",
-    "sha256":  "ada73f9cea821a739cbc4366ee9500d6ef8ec0f3c37000a965782d2e407fa4e4"
+    "version_name":  "v2.7.2",
+    "changelog":  "Startup Password Gate (remove per-menu admin lock), WO MP Readiness KPI sync, and Work Order Readiness \u0026 Shortage Matrix data fix",
+    "sha256":  "2bf7ee6171224c08ccfd0c2d27ecca54ea19ce83e50d5494c7ce28bd0354399c"
 }

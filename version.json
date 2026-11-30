@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.79,
-    "version_code":  273,
+    "version_code":  274,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-11-30",
-    "version_name":  "v2.7.3",
-    "changelog":  "Batch MIGO Cancellation (A03): Rename mode label, add Document Date (BLDAT) \u0026 Posting Date (BUDAT) inputs before Enter",
-    "sha256":  "9ebef51cf702d12aaaecfbded67ad4971708edd235977e8d7e56170c8183fdfc"
+    "version_name":  "v2.7.4",
+    "changelog":  "Fix Batch MIGO Cancellation (A03): Set Document Date (BLDAT) \u0026 Posting Date (BUDAT) after Mat Doc Enter and before Check/Post",
+    "sha256":  "0e5374aa2cbf8acb3cd18437091951789cf45feee42d68c0f987304d293c3be0"
 }

@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.79,
-    "version_code":  272,
+    "version_code":  273,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-11-29",
-    "version_name":  "v2.7.2",
-    "changelog":  "Startup Password Gate (remove per-menu admin lock), WO MP Readiness KPI sync, and Work Order Readiness \u0026 Shortage Matrix data fix",
-    "sha256":  "2bf7ee6171224c08ccfd0c2d27ecca54ea19ce83e50d5494c7ce28bd0354399c"
+    "release_date":  "2026-11-30",
+    "version_name":  "v2.7.3",
+    "changelog":  "Batch MIGO Cancellation (A03): Rename mode label, add Document Date (BLDAT) \u0026 Posting Date (BUDAT) inputs before Enter",
+    "sha256":  "9ebef51cf702d12aaaecfbded67ad4971708edd235977e8d7e56170c8183fdfc"
 }

@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.79,
-    "version_code":  275,
+    "size_mb":  77.83,
+    "version_code":  276,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-04",
-    "version_name":  "v2.7.5",
-    "changelog":  "Part Reference CAT: Make all specs, numbers, and table cells selectable for flexible copy-paste (One Safe Source, Ref Coupling, HIS CAT, Where-Used) + MB52 blank MATNR-LOW",
-    "sha256":  "eea824789f709fdff0ac8f089d38042a30f412617dc5a87c5e6f32b280c42af8"
+    "release_date":  "2026-12-05",
+    "version_name":  "v2.7.6",
+    "changelog":  "Redesign all 6 Report Analysis email dashboards (Readiness MP/WO, Counter Follow-Up, OTIF Daily, Turnover, GIT Monitoring) to Light Executive Inventory English + fix GIT email routing",
+    "sha256":  "876ae53bda48c42b3313526ae431ada1a372370de8bb481d83992fcaf25de913"
 }

@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.84,
-    "version_code":  282,
+    "size_mb":  77.86,
+    "version_code":  283,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-06",
-    "version_name":  "v2.8.2",
-    "changelog":  "Hotfix: Remove invalid DarkTextBox resource reference in AndroHeld Remote Config Center",
-    "sha256":  "bdd10335a0c78a1fccf7932b97958a9037be6c346ca20b5a382db76beffccbc2"
+    "version_name":  "v2.8.3",
+    "changelog":  "UI/UX Upgrade: AndroHeld MDM Cyber-Slate Glass Bento Dashboard via WebView2 (KPI, Compliance Ring, Site Distribution, Remote Broadcast \u0026 Endpoint Config)",
+    "sha256":  "317ae4d5ee8f3959ed2a2db4b5b390c08bb20c0268b728f4f0840538d4ce2d87"
 }

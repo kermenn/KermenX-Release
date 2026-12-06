@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.86,
-    "version_code":  284,
+    "size_mb":  77.9,
+    "version_code":  285,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-06",
-    "version_name":  "v2.8.4",
-    "changelog":  "Macro SAP Stock Info: Output strictly raw INVENTORY DDMMYYYY.XLSX without auto-generating SUMMARY \u0026 PROCESSED",
-    "sha256":  "918c92ff960e52762787699eb13627cbc20e56b33cd514b852f55f0c8674cdf0"
+    "version_name":  "v2.8.5",
+    "changelog":  "Report Analysis: Tambah modul Part Mapping \u0026 Multi-Site MEP Compare (Where-Used), Download Form MEP Baku, serta dukungan SAP Stock Info \u0026 Simple Part List",
+    "sha256":  "405fceba43105b531cd0d796d7d019c700e341f20c7a90ee97d25f4c8b268427"
 }

@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.86,
-    "version_code":  283,
+    "version_code":  284,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-06",
-    "version_name":  "v2.8.3",
-    "changelog":  "UI/UX Upgrade: AndroHeld MDM Cyber-Slate Glass Bento Dashboard via WebView2 (KPI, Compliance Ring, Site Distribution, Remote Broadcast \u0026 Endpoint Config)",
-    "sha256":  "317ae4d5ee8f3959ed2a2db4b5b390c08bb20c0268b728f4f0840538d4ce2d87"
+    "version_name":  "v2.8.4",
+    "changelog":  "Macro SAP Stock Info: Output strictly raw INVENTORY DDMMYYYY.XLSX without auto-generating SUMMARY \u0026 PROCESSED",
+    "sha256":  "918c92ff960e52762787699eb13627cbc20e56b33cd514b852f55f0c8674cdf0"
 }

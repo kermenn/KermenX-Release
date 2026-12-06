@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.83,
-    "version_code":  280,
+    "size_mb":  77.84,
+    "version_code":  281,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-06",
-    "version_name":  "v2.8.0",
-    "changelog":  "AndroHeld MDM: Role Management (ADMIN/USER badge \u0026 1-click role toggle via Supabase)",
-    "sha256":  "0b059129aadd64a27545b8012b16e0e7040bd1a9cc8fd84ddd5fa7ea911eb26e"
+    "version_name":  "v2.8.1",
+    "changelog":  "AndroHeld MDM: Remote Broadcast Banner, Endpoint Config Center \u0026 Force Resync/Reauth Commands",
+    "sha256":  "4fb42b92682145bb95bc728b4b91f0f32096413df32c95b1a7fe9ca2102096f5"
 }

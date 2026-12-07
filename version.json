@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.92,
-    "version_code":  285,
+    "version_code":  286,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-07",
-    "version_name":  "v2.8.5",
-    "changelog":  "AndroHeld MDM: Support 3-tier Role (SUPER_ADMIN, ADMIN, USER) \u0026 target v5.7.0",
-    "sha256":  "ece4ea677ccf45deeab855a58a211253e38159bf6ad5d69072cb7bdf63ebca92"
+    "version_name":  "v2.8.6",
+    "changelog":  "AndroHeld MDM: Support 3-tier Role (SUPER_ADMIN, ADMIN, USER) \u0026 target v5.7.1",
+    "sha256":  "f8d3f2d0dcb181d140085d9fbf62c38ac0bee44d4cb8654cbde03830e6643f0f"
 }

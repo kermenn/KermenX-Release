@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.92,
-    "version_code":  286,
+    "size_mb":  77.97,
+    "version_code":  287,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-07",
-    "version_name":  "v2.8.6",
-    "changelog":  "AndroHeld MDM: Support 3-tier Role (SUPER_ADMIN, ADMIN, USER) \u0026 target v5.7.1",
-    "sha256":  "f8d3f2d0dcb181d140085d9fbf62c38ac0bee44d4cb8654cbde03830e6643f0f"
+    "release_date":  "2026-12-10",
+    "version_name":  "v2.8.7",
+    "changelog":  "STO Generator (Source HUB) plant 1346/SLoc DMDV \u0026 Fitur Converter PID (FORMM904B) ke 1 Sheet Excel (Temporary) + Unduh Engine PDF",
+    "sha256":  "d3d44c42eb61ae2a92ea5c24b2ec33ddea4add79fab5a4a8c2b233bcd3ac4fa7"
 }

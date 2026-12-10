@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  77.97,
-    "version_code":  287,
+    "version_code":  288,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
     "release_date":  "2026-12-10",
-    "version_name":  "v2.8.7",
-    "changelog":  "STO Generator (Source HUB) plant 1346/SLoc DMDV \u0026 Fitur Converter PID (FORMM904B) ke 1 Sheet Excel (Temporary) + Unduh Engine PDF",
-    "sha256":  "d3d44c42eb61ae2a92ea5c24b2ec33ddea4add79fab5a4a8c2b233bcd3ac4fa7"
+    "version_name":  "v2.8.8",
+    "changelog":  "Fix unduhan Engine PDF via direct raw.githubusercontent.com (IPv4 + curl fallback) untuk Converter PID to Excel",
+    "sha256":  "3c7b1b8f0c617711ff7b547f9e6eae46df0fa9719a90a3f36d6969e2e67f85c4"
 }

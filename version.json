@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.97,
-    "version_code":  290,
+    "size_mb":  77.98,
+    "version_code":  291,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-10",
-    "version_name":  "v2.8.10",
-    "changelog":  "Fix force-close di ~95-100% saat konversi PDF PID (thread-safe AppendLog \u0026 Dispatcher.BeginInvoke)",
-    "sha256":  "54e394e05d64066a04c2e86b9c11c442288160b5c79c1bafe86dcc729174c266"
+    "release_date":  "2026-12-12",
+    "version_name":  "v2.8.11",
+    "changelog":  "Add AndroHeld Security Monitor tab in MDM Admin Center (real-time threat alerts + 1-click Lock Device)",
+    "sha256":  "575d11b65dbab5deecc0c2ff9f98b5ccc883fe4eb333405f037db9265ac48510"
 }

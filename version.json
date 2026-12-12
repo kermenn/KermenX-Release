@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  77.99,
-    "version_code":  292,
+    "size_mb":  78.01,
+    "version_code":  293,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-12",
-    "version_name":  "v2.8.12",
-    "changelog":  "Add Database \u0026 Arsip tab in AndroHeld MDM (Supabase storage monitor, Edit/Delete transactions, Backup CSV, and Annual Cleaning)",
-    "sha256":  "f8dbe791a4bb57de59a33db4680a872b3c3240dbaf84c50857f52b2cb4aa2499"
+    "release_date":  "2026-12-13",
+    "version_name":  "v2.8.13",
+    "changelog":  "Add DB capacity percentage, LX02 XLSX cloud sync, and PID PDF audit uploader/exporter in AndroHeld MDM",
+    "sha256":  "b6d4d2f3f34fa6625d91ad91d781001034631c448fefa94cc4d29102405bfcd2"
 }

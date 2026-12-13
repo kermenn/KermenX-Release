@@ -1,10 +1,10 @@
 ﻿{
-    "size_mb":  78.01,
-    "version_code":  293,
+    "size_mb":  78.03,
+    "version_code":  294,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-13",
-    "version_name":  "v2.8.13",
-    "changelog":  "Add DB capacity percentage, LX02 XLSX cloud sync, and PID PDF audit uploader/exporter in AndroHeld MDM",
-    "sha256":  "b6d4d2f3f34fa6625d91ad91d781001034631c448fefa94cc4d29102405bfcd2"
+    "release_date":  "2026-12-14",
+    "version_name":  "v2.8.14",
+    "changelog":  "Converter PID to Excel \u0026 Opname Hub (Sync LX02, Push PID dengan pilih user, Download .XLSX format PID 17 kolom), kapasitas bar Supabase ringkas, \u0026 layout AndroHeld Cloud responsif",
+    "sha256":  "44be5103092080b9e438536b2196310e8827727e3b1908e25452abb315d61a01"
 }

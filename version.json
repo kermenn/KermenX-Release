@@ -1,10 +1,10 @@
 ﻿{
     "size_mb":  78.03,
-    "version_code":  294,
+    "version_code":  295,
     "download_url":  "https://raw.githubusercontent.com/kermenn/KermenX-Release/main/KermenX-Update.zip",
     "min_supported_version":  "v2.0.0",
-    "release_date":  "2026-12-14",
-    "version_name":  "v2.8.14",
-    "changelog":  "Converter PID to Excel \u0026 Opname Hub (Sync LX02, Push PID dengan pilih user, Download .XLSX format PID 17 kolom), kapasitas bar Supabase ringkas, \u0026 layout AndroHeld Cloud responsif",
-    "sha256":  "44be5103092080b9e438536b2196310e8827727e3b1908e25452abb315d61a01"
+    "release_date":  "2026-12-15",
+    "version_name":  "v2.8.15",
+    "changelog":  "Compact List \u0026 Bottom Sheet untuk daftar pengguna AndroHeld di MDM Admin Center, serta update target Fleet Version v5.8.7+",
+    "sha256":  "39106941b3399d3ae52a51f8592ffb11f0043e1fadf3883925d7fc083a178059"
 }
